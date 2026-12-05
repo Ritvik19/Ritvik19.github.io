@@ -605,5 +605,13 @@ const small_llms = [
     description:
       "An open-source 30B causal language model designed specifically for autonomous agentic tasks on consumer hardware, integrating multi-step reasoning, reliable tool use, and failure recovery in a single model that runs locally without requiring cloud infrastructure. It supports both text and image inputs, and covers about 140 languages.",
     tags: ["Language Models", "Transformer Decoder", "Small LLMs", "Multimodal Models", "Agentic Models"]
+  },
+  {
+    title: "Nemotron 3.5 Bolt E4B 4GB",
+    link: "b2b33c0c3387",
+    date: "October 2026",
+    description:
+      "An open language model, further post-trained from Gemma-4-E4B-it, optimized for speed and intelligence per GB of memory for fast, local conversational agents. It excels in multi-turn tool use, instruction following, and context grounding, supports reasoning and non-reasoning modes, generates concise responses, and achieves the highest average accuracy with fewer tokens compared to Gemma-4-E4B-it and Qwen3.5-4B across 21 benchmarks.",
+    tags: ["Language Models", "Transformer Decoder", "Small LLMs", "Nvidia", "Gemma", "Agentic Models", "Reasoning"]
   }
 ];

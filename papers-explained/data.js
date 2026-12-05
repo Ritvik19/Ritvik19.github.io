@@ -12,6 +12,7 @@ const nav_data = {
   "Datasets": ["Datasets"],
   "Neural Network Layers": ["Neural Network Layers"],
   "Model Merging": ["Model Merging"],
+  "Decision Models": ["Decision Models"],
   "Miscellaneous Studies": ["Miscellaneous Studies"],
   "Broad Studies": ["Surveys", "Journeys", "Literature Review"],
 }
@@ -43,6 +44,7 @@ const all_classes = [
   "Datasets",
   "Neural Network Layers",
   "Model Merging",
+  "Decision Models",
   "Miscellaneous Studies",
 ];
 
@@ -73,6 +75,7 @@ const papers_data = [
     datasets,
     neural_network_layers,
     model_merging,
+    decision_models,
     miscellaneous_studies,
 ];
 

@@ -470,5 +470,21 @@ const reasoning_models = [
     description:
       "An open and reproducible post-training recipe on GLM-4.5-Air-Base (106B-A12B) which improves over the official GLM-4.5-Air post-trained release and is competitive with similarly sized open models.",
     tags: ["Language Models", "Reinforcement Learning", "Mixture-of-Experts"]
+  },
+  {
+    title: "Traverse",
+    link: "a2ed32b4792a",
+    date: "September 2026",
+    description:
+      "Introduces an autonomous search harness for information-seeking agents, featuring a Rubric, Answer, Verify state machine and a Seal Memory tool for agent-controlled context management. The model is trained with a final-segment-only reinforcement learning strategy to address Seal Collapse (a failure in memory tool learning).",
+    tags: ["Reinforcement Learning", "Search Agents"],
+  },
+  {
+    title: "DR Tulu 2",
+    link: "ef30e1637b32",
+    date: "December 2026",
+    description:
+      "A framework that enables scalable, long-horizon reinforcement learning for Deep Research agents by automatically generating research tasks and simulated search environments from document collections and a small set of seeds by fetching and indexing web pages likely to be needed during training.",
+    tags: ["Reinforcement Learning", "Deep Research"],
   }
 ];

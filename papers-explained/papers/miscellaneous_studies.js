@@ -729,6 +729,14 @@ const miscellaneous_studies = [
     tags: ["Language Models"]
   },
   {
+    title: "HumanLM",
+    link: "6ec69f688a7d",
+    date: "February 2026",
+    description:
+      "A training framework for large language model-based user simulators that goes beyond imitating surface-level language patterns by generating natural-language latent states such as beliefs, emotions, and stances that psychologically drive real user responses. These latent states are aligned with ground truth user replies through reinforcement learning.",
+    tags: ["Language Models"],
+  },
+  {
     title: "NuExtract 3.0",
     link: "f722082999b5#5c4f",
     date: "March 2026",
@@ -801,11 +809,19 @@ const miscellaneous_studies = [
     tags: ["Language Models", "Reasoning"],
   },
   {
-    title: "Releasing the Inner Jev",
-    link: "71e57afc0834",
+    title: "UserLM 2.0",
+    link: "8a4890ecf16a",
     date: "October 2026",
     description:
-      "This work shows that existing open instruction-tuned language models can achieve comparable performance without any additional training by reading out answers from letters in the model’s output logits at the last token position and a simple supervised fine-tuning recipe can improve their performance further.",
-    tags: ["Language Models", "Reasoning"],
+      "A user simulator model developed using reinforcement learning to jointly optimize for task intent adherence (task fidelity) and behavioral naturalness by rewarding these qualities during training. It operationalizes naturalness through a lightweight, adversarially-trained discriminator.",
+    tags: ["Language Models"],
+  },
+  {
+    title: "Single Action Compaction",
+    link: "05e0aa344e3a",
+    date: "November 2026",
+    description:
+      "Shows that through frequent compaction, across a broad range of long-horizon and long-input tasks the frontier language models sacrifice little to no task accuracy when maintaining short contexts. LLM performance does not collapse on long-horizon software engineering tasks even when taking at most one action per context, and based on that outlines the concept of semantic state space models (SSSMs).",
+    tags: ["Language Models", "Agentic Systems"],
   }
 ];

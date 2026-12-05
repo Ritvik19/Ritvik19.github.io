@@ -521,5 +521,13 @@ const datasets = [
     description:
       "A benchmark of 500 realistic agentic data-collection tasks for knowledge work, where each task requires systems to discover large sets of entities (the “wide” axis) and establish facts about each through orchestrated web searches (the “deep” axis). Grading is reference-free and evidence-verified by re-fetching cited pages, aggregating record-level judgments into soft and hard precision, recall, and F1 metrics, making WANDR uniquely challenging and unsaturated.",
     tags: ["Datasets", "Benchmark", "Agentic Systems"],
+  },
+  {
+    title: "Nemotron Pretraining Indic v1",
+    link: "44df30a29ee2",
+    date: "October 2026",
+    description:
+      "A source-traceable synthetic pretraining corpus containing approximately 2.8 trillion tokens, covering all 22 scheduled Indian languages in their native scripts and twelve in romanized form, created using a GPU-accelerated pipeline that translates curated English documents, assesses and repairs translation quality, preserves document structure and technical content, and supports scalable multilingual data construction.",
+    tags: ["Datasets", "Language Model Datasets", "Synthetic Data", "Multilingual Datasets"],
   }
 ];

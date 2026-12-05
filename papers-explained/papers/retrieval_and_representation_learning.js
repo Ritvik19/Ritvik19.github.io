@@ -379,5 +379,13 @@ const retrieval_and_representation_learning = [
     description:
       "Natively multimodal embedding model built on the Gemini architecture that maps text, images, video, audio, and PDFs into a single unified embedding space across 100+ languages, supports interleaved multimodal inputs, and uses Matryoshka Representation Learning to flexibly scale embedding dimensions.",
     tags: ["Representation Learning", "Multimodal Models", "Multilingual Models"]
+  },
+  {
+    title: "EmbeddingGemma 2",
+    link: "e1b30d1d6db9",
+    date: "October 2026",
+    description:
+      "A 744M-parameter open multimodal embedding model that natively maps text, images, audio, video, and mixed combinations into a unified embedding space, using a modular architecture with separate modality encoders (text, vision, audio) feeding into a shared bidirectional transformer backbone. It introduces innovations like simplified per-layer embeddings, a multi-stage curriculum with modality and objective progression, outperforming both specialist and much larger models.",
+    tags: ["Representation Learning", "Multimodal Models"]
   }
 ];
