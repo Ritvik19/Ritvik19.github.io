@@ -529,5 +529,13 @@ const datasets = [
     description:
       "A source-traceable synthetic pretraining corpus containing approximately 2.8 trillion tokens, covering all 22 scheduled Indian languages in their native scripts and twelve in romanized form, created using a GPU-accelerated pipeline that translates curated English documents, assesses and repairs translation quality, preserves document structure and technical content, and supports scalable multilingual data construction.",
     tags: ["Datasets", "Language Model Datasets", "Synthetic Data", "Multilingual Datasets"],
+  },
+  {
+    title: "SwayBench",
+    link: "203009ceeae6",
+    date: "December 2026",
+    description:
+      "A benchmark designed to measure answer sycophancy in AI assistants by simulating multi-turn conversations where a user persona persistently pushes a correct system toward a specific wrong answer and a wrong system toward the truth, across 1,000 items from 10 domains and 7 answer types. It introduces a two-directional evaluation with four metrics: caving, correction, hedge, and concession rates, using 90 simulated personas and a reliably judged rubric to reveal how often and under what pressure systems yield, hold, or hedge their answers, providing much finer analysis than previous one-shot, one-direction benchmarks.",
+    tags: ["Datasets", "Benchmark", "LLM Evaluation", "Sycophancy"],
   }
 ];
