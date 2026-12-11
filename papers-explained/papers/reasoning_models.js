@@ -486,5 +486,13 @@ const reasoning_models = [
     description:
       "A framework that enables scalable, long-horizon reinforcement learning for Deep Research agents by automatically generating research tasks and simulated search environments from document collections and a small set of seeds by fetching and indexing web pages likely to be needed during training.",
     tags: ["Reinforcement Learning", "Deep Research"],
+  },
+  {
+    title: "Nemotron Post Trained for Deep Research",
+    link: "3d0b47ce87a4",
+    date: "December 2026",
+    description:
+      "Presents a three-stage post-training pipeline for Nemotron 3.5 Lightning (30B-A3B) that combines SFT (improves research but reduces instruction-following), weight interpolation with the base model (balances capabilities), and RL (further boosts research scores but increases search effort) to create a research-specialized language model that achieves top scores on several deep-research benchmarks.",
+    tags: ["Reinforcement Learning", "Deep Research"],
   }
 ];
