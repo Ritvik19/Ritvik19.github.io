@@ -400,6 +400,14 @@ const reasoning_models = [
     tags: ["Reinforcement Learning", "Reward Design"]
   },
   {
+    title: "Quest",
+    link: "6a319459db40",
+    date: "May 2026",
+    description:
+      "A family of open models (2B–35B parameters) developed as general-purpose deep research agents, capable of fact seeking, citation grounding, and report synthesis across diverse long-horizon tasks using a scalable data synthesis pipeline using rubric trees and a built-in context management mechanism for extended reasoning.",
+    tags: ["Reinforcement Learning", "Deep Research"],
+  },
+  {
     title: "MAI Thinking-1",
     link: "e5afeca9bbfc",
     date: "June 2026",
